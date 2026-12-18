@@ -1,0 +1,45 @@
+{
+  "schema_version": "plykit-awesome-prompts-v1",
+  "repo_name": "awesome-muse-image-2-prompts",
+  "model_slug": "muse-image",
+  "official_model_name": "Muse Image 2",
+  "official_maker": "Meta",
+  "canonical_url": "https://plykit.ai/muse-image",
+  "lifecycle_status": "ACTIVE",
+  "modes": [
+    "text-to-image",
+    "image-editing"
+  ],
+  "credit_summary_en": "Upfront credit quote shown before every run on Plykit; technical or safety failures auto-refund 100%.",
+  "prompt_count": 4,
+  "prompts": [
+    {
+      "id": "mi2-architectural-cafe-t2i",
+      "title_en": "Architectural Sunlight Cafe Photography",
+      "title_zh": "建筑光影咖啡馆实拍",
+      "mode": "text-to-image",
+      "file": "prompts/mi2-architectural-cafe-t2i.md"
+    },
+    {
+      "id": "mi2-swiss-typography-poster",
+      "title_en": "Swiss Grid Exhibition Typography Poster",
+      "title_zh": "瑞士网格展演排版海报",
+      "mode": "text-to-image",
+      "file": "prompts/mi2-swiss-typography-poster.md"
+    },
+    {
+      "id": "mi2-ultrawide-fjord-3x1",
+      "title_en": "Ultrawide 3:1 Nordic Fjord Banner",
+      "title_zh": "超宽 3:1 北欧峡湾横幅",
+      "mode": "text-to-image",
+      "file": "prompts/mi2-ultrawide-fjord-3x1.md"
+    },
+    {
+      "id": "mi2-multi-ref-terrace-edit",
+      "title_en": "Multi-Reference Lifestyle Terrace Composite",
+      "title_zh": "多参考图露台场景融合编辑",
+      "mode": "image-editing",
+      "file": "prompts/mi2-multi-ref-terrace-edit.md"
+    }
+  ]
+}
